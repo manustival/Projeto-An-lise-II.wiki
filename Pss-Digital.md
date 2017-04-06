@@ -20,3 +20,5 @@ Welcome to the Projeto-An-lise-II wiki!
 ![Analise Pessoa](https://github.com/manustival/Projeto-An-lise-II/blob/master/Diagrama%20Nivel%20Analise%20-%20Usuario.jpg)
 
 ![mer](https://github.com/manustival/Projeto-An-lise-II/blob/master/banco%20de%20dados.png)
+
+![Diagrama de Componentes](https://github.com/manustival/Projeto-An-lise-II/blob/master/Component%20Diagram%20Pss%20Digital.jpg)
