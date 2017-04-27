@@ -39,3 +39,5 @@ A convocação dos candidatos será feita observando-se a necessidade de cada NR
 ![mer](https://github.com/manustival/Projeto-An-lise-II/blob/master/banco%20de%20dados.png)
 
 ![Diagrama de Componentes](https://github.com/manustival/Projeto-An-lise-II/blob/master/Component%20Diagram%20Pss%20Digital.jpg)
+
+![Diagrama de Sequencia](https://github.com/manustival/Projeto-An-lise-II/blob/master/Diagrama%20sequencia.png)
