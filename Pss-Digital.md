@@ -1,7 +1,11 @@
 **Concepção**
+
+
 O projeto surgiu de uma análise detalhada de campo, vendo necessidades do coordenador, professores e afetando diretamente o aluno em si. Informatizar o Processo Seletivo Simplificado (PSS), a fim de que as contratações temporárias de professores para a rede estadual sejam mais ágeis, rápidas e práticas. Não prejudicando alunos com a falta de aulas e nem os professores com a falta de trabalho.
 
 **Detalhamento do Projeto**
+
+
 Este projeto visa agilizar e otimizar a escolha de profissionais da educação pela equipe responsável, pontuando cada profissional de acordo com sua formação e cursos efetuados, e levando em conta o tempo em que o profissional ficou ativo no último semestre letivo.
 O sistema consiste em auxiliar coordenadores da rede estadual a novas contratações temporárias de professores em um processo seletivo simplificado - PSS, regidas pelas Leis de Diretrizes e Bases da Educação - LDB e Contrato em Regime Especial – CRES. 
 A cada edital de abertura das inscrições, o candidato deve possuir cadastro prévio no Sistema PSS, no endereço eletrônico: www.seinscrevaaqui.com.br, para, na sequência, realizar a inscrição, sendo responsável pela atualização de seus dados. Para se cadastrar o candidato precisa ter, no mínimo, 18 anos completos e, no máximo, 69 anos, no momento da convocação para comprovação de títulos. Após o cadastramento, estará disponível a inscrição do candidato para o processo, sendo este constituído em prova de títulos referente à escolaridade, tempo de serviço e aperfeiçoamento. O candidato poderá realizar até 3 inscrições, em funções/disciplinas diferentes, em até 2 municípios do mesmo NRE (Núcleo Regional Estadual), desde que possua os requisitos mínimos exigidos e se houver inscrição disponível. Após a conclusão da inscrição, não será possível incluir ou alterar informações. 
