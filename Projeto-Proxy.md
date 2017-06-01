@@ -1,13 +1,16 @@
-![Model](https://github.com/manustival/Projeto-An-lise-II/blob/master/Camada%20Model.jpg)Projeto de cadastro de Aplicações!
+![Model](https://github.com/manustival/Projeto-An-lise-II/blob/master/Model%20proxy.jpg)
 
-![BC](https://github.com/manustival/Projeto-An-lise-II/blob/master/Camada%20BC.jpg)
+![DAO](https://github.com/manustival/Projeto-An-lise-II/blob/master/DAO%20proxy.jpg)
 
-![DAO](https://github.com/manustival/Projeto-An-lise-II/blob/master/Camada%20DAO.jpg)
+![View](https://github.com/manustival/Projeto-An-lise-II/blob/master/View%20Proxy.jpg)
 
-![View](https://github.com/manustival/Projeto-An-lise-II/blob/master/Camada%20View.jpg)
+![Cadastro Usuario](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Cadastrar%20Usuario%20Proxy.jpg)
 
-![Diagrama de Sequencia 01](https://github.com/manustival/Projeto-An-lise-II/blob/master/Diagrama%20de%20Sequencia%2001.jpg)
+![Cadastro Telas](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Cadastro%20de%20Telas%20Proxy.jpg)
 
-![Diagrama de Sequencia 02](https://github.com/manustival/Projeto-An-lise-II/blob/master/Diagrama%20de%20Sequencia%2002.jpg)
+![Login](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Login%20Proxy.jpg)
 
-![Prototipos de Tela](https://github.com/manustival/Projeto-An-lise-II/blob/master/Prototipos%20de%20Tela.jpg)
+
+
+
+
