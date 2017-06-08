@@ -28,19 +28,21 @@ A convocação dos candidatos será feita observando-se a necessidade de cada NR
 
 ![Model](https://github.com/manustival/Projeto-An-lise-II/blob/master/Model%20-%20Pss%20Digital.jpg)
 
-![BC](https://github.com/manustival/Projeto-An-lise-II/blob/master/Business%20Controller.jpg)ithub.com/manustival/Projeto-An-lise-II/blob/master/View%20-%20Pss%20Digital.jpg)
+![BC](https://github.com/manustival/Projeto-An-lise-II/blob/master/Business%20Controller.jpg)
 
 ![DAO](https://github.com/manustival/Projeto-An-lise-II/blob/master/DAO.jpg)
 
 ![View](https://github.com/manustival/Projeto-An-lise-II/blob/master/View.jpg)
 
+![Utils](https://github.com/manustival/Projeto-An-lise-II/blob/master/Utils.jpg)
+
 ![Analise Pessoa](https://github.com/manustival/Projeto-An-lise-II/blob/master/Diagrama%20Nivel%20Analise%20-%20Usuario.jpg)
 
 ![mer](https://github.com/manustival/Projeto-An-lise-II/blob/master/banco%20de%20dados.png)
 
-![Diagrama de sequencia Inscricao](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Inscricao.jpg)
+![Diagrama Sequencia Inscricao](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Inscricao.jpg)
 
-![Diagrama de sequencia Loop Inscricao](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Tentativa%20Inscricao.jpg)
+![Diagrama Sequencia Loop](https://github.com/manustival/Projeto-An-lise-II/blob/master/Sequence%20Diagram%20Tentativa%20Inscricao.jpg)
 
 ![Diagrama de Componentes](https://github.com/manustival/Projeto-An-lise-II/blob/master/Component%20Diagram%20Pss%20Digital.jpg)
 
